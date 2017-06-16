@@ -6,6 +6,8 @@ This gamemode was born at the half of 2014, when the Garry's Mod server called "
 
 Across the years, I worked on the enhancement of all this content in order to let many people play with the more scifi stuff as possible.
 
+**Official Website:** [https://scifi.elanis.eu](https://scifi.elanis.eu)
+
 # Wiki summary
 This wiki will present how to use many features of our addon categorized as:
 * [Installation](https://github.com/Elanis/SciFi-Pack-Addon-Gamemode/wiki/Installation)
